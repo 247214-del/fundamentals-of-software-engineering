@@ -1,2 +1,3 @@
-# fundamentals-of-software-engineering
-Repository for Fundamentals of Software Engineering course.
+## Student Info
+- Ініціали: О. Л. О.
+- Група: 371
